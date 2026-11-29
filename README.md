@@ -13,18 +13,12 @@
 
 </div>
 
-
-
-
-
-
-
 # 💫 MY PORTFOLIO
 
-👋 Hi, I'm **Jay Pawar**  
-🎓 **BCA (Science) Student | Tech Enthusiast**  
-💻 Passionate about **Full Stack Development** & **Software Engineering**  
-🌱 Currently building web apps and honing problem-solving skills with C/C++  
+👋 Hi, I'm **Jay Pawar**  
+🎓 **BCA (Science) Student | Tech Enthusiast**  
+💻 Passionate about **Full Stack Development** & **Software Engineering**  
+🌱 Currently building web apps and honing problem-solving skills with C/C++  
 
 ---
 
@@ -40,20 +34,40 @@
 
 🚀 **Featured Projects:**
 
+- 📌 **[Mould PM Plan — ToolSync PM](https://spinks-softech-pm-plan-handel.web.app)**
+  * **Description:** Preventive Maintenance planning and tracking web app for 70+ injection moulding tools with `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
+  * **Tech Stack:** `HTML` `Tailwind CSS` `JavaScript` `ExcelJS` `Tesseract.js`
+  * 🌐 **Live Demo:** [Live App](https://spinks-softech-pm-plan-handel.web.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
+
+- 📌 **[ATS-Friendly Resume Editor](https://resume-editor-weld-three.vercel.app/)**
+  * **Description:** A clean web-based resume editor built for structured formatting and ATS-friendly resume creation.
+  * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
+  * 🌐 **Live Demo:** [Live App](https://resume-editor-weld-three.vercel.app/) | 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/resume-editor-)
+
+- 📌 **[Personal Portfolio Website](https://portfolio-website-eta-seven-24.vercel.app)**
+  * **Description:** Personal developer portfolio showcasing software projects, technical skills, and web deployments.
+  * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
+  * 🌐 **Live Demo:** [Live App](https://portfolio-website-eta-seven-24.vercel.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
+
+- 📌 **[News Editorial & Punya Nagari CMS](https://news-editorial-content-management-s.vercel.app/index.html)**
+  * **Description:** Editorial content management interface and newsroom layout platform with workflow state and print-fit planning.
+  * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
+  * 🌐 **Live Demo:** [Editorial CMS](https://news-editorial-content-management-s.vercel.app/index.html) | [Punya Nagari](https://punya-nagari-news-pepar-website.vercel.app/)
+
 - 📌 **[Student Notes Save Web](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)**
-  * **Description:** A web application designed for students to organize, store, and manage study notes efficiently.
-  * **Tech Stack:** `HTML` `CSS` `JavaScript`
-  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)
+  * **Description:** A web application designed for students to organize, store, and manage study notes efficiently.
+  * **Tech Stack:** `HTML` `CSS` `JavaScript`
+  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)
 
 - 📌 **[Smart Challan Engine](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)**
-  * **Description:** An automated system built to streamline and process digital challan management and tracking logic.
-  * **Tech Stack:** `Software Logic` `Full Stack / Web`
-  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)
+  * **Description:** An automated system built to streamline and process digital challan management and tracking logic.
+  * **Tech Stack:** `Software Logic` `Full Stack / Web`
+  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)
 
 - 📌 **[ATM System Application](https://github.com/jay-soft-dev/ATM)**
-  * **Description:** A core logic implementation simulating standard Automated Teller Machine operations such as deposits, withdrawals, and balance inquiries.
-  * **Tech Stack:** `C` `C++`
-  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/ATM)
+  * **Description:** A core logic implementation simulating standard Automated Teller Machine operations such as deposits, withdrawals, and balance inquiries.
+  * **Tech Stack:** `C` `C++`
+  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/ATM)
 
 ---
 
@@ -76,6 +90,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
 ---
+
 ### 🏢 Virtual Internships & Simulations
 
 - 🛡️ **Tata** – Cybersecurity Analyst Job Simulation *(IAM Fundamentals & Custom Security Solutions)*
@@ -84,36 +99,38 @@
 - 📊 **Deloitte** – Data Analytics Job Simulation *(Data Forensics & Analysis)*
 
 ---
-📜 **Certifications:**
 
-- ☁️ **AWS Academy Graduate – Cloud Foundations** (20 Hours) | [Verify Badge](https://www.credly.com/go/4hpiCFuu)[cite: 4]
-- 🤖 **AWS Academy Graduate – Generative AI Foundations** (12 Hours) | [Verify Badge](https://www.credly.com/badges/ea24ae41-c66f-4397-b088-dcf92f20c378)[cite: 3]
-- 🎓 **Certificate in Basics of AI** – *Amity University Online*[cite: 2]
-- 📊 **Certificate in Advanced Excel** – *Amity University Online*[cite: 1]
-- 💼 **Certificate in Strategic Human Resource Management** – *Amity University Online*[cite: 6]
-- 🎯 **Certificate in Leadership and Motivation in Organization** – *Amity University Online*[cite: 7]
+### 📜 Certifications:
+
+- ☁️ **AWS Academy Graduate – Cloud Foundations** (20 Hours) | [Verify Badge](https://www.credly.com/go/4hpiCFuu)
+- 🤖 **AWS Academy Graduate – Generative AI Foundations** (12 Hours) | [Verify Badge](https://www.credly.com/badges/ea24ae41-c66f-4397-b088-dcf92f20c378)
+- 🎓 **Certificate in Basics of AI** – *Amity University Online*
+- 📊 **Certificate in Advanced Excel** – *Amity University Online*
+- 💼 **Certificate in Strategic Human Resource Management** – *Amity University Online*
+- 🎯 **Certificate in Leadership and Motivation in Organization** – *Amity University Online*
 - ⚡ **Modules Completed:** *Programming in C*, *Computer Fundamentals*, *Introduction to Computers* (Amity University)
 
 ---
 
-📊 **GitHub Stats:**
----
+### 📊 GitHub Stats:
 
 ### 🏆 GitHub Highlights
 
 <p align="left">
-  <a href="https://github.com/jay-soft-dev">
-    <img src="https://custom-icon-badges.demolab.com/badge/GitHub-Profile-107C10?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/jay-soft-dev">
-    <img src="https://img.shields.io/github/followers/jay-soft-dev?label=Followers&style=for-the-badge&color=238636&logo=github" />
-  </a>
-  <a href="https://github.com/jay-soft-dev">
-    <img src="https://img.shields.io/github/stars/jay-soft-dev?style=for-the-badge&color=e3b341&logo=github" />
-  </a>
+  <a href="https://github.com/jay-soft-dev">
+    <img src="https://custom-icon-badges.demolab.com/badge/GitHub-Profile-107C10?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/jay-soft-dev">
+    <img src="https://img.shields.io/github/followers/jay-soft-dev?label=Followers&style=for-the-badge&color=238636&logo=github" />
+  </a>
+  <a href="https://github.com/jay-soft-dev">
+    <img src="https://img.shields.io/github/stars/jay-soft-dev?style=for-the-badge&color=e3b341&logo=github" />
+  </a>
 </p>
+
 ### 📈 Contribution Activity Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jay-soft-dev&theme=react-dark&hide_border=true" alt="Contribution Activity Graph" />
 
- 
+> Note: If the activity graph image is temporarily slow to load from the external host, view full live commits & contributions directly on [GitHub Profile](https://github.com/jay-soft-dev).
+> 
