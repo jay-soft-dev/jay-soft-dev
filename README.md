@@ -130,7 +130,9 @@
 
 ### 📈 Contribution Activity Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jay-soft-dev&theme=react-dark&hide_border=true" alt="Contribution Activity Graph" />
+### 📈 Contribution Activity
 
+- **395+ Contributions** across **45+ repositories** with consistent monthly commits & live builds.
+- View full live contribution graph & activity on **[GitHub Profile](https://github.com/jay-soft-dev)**.
 > Note: If the activity graph image is temporarily slow to load from the external host, view full live commits & contributions directly on [GitHub Profile](https://github.com/jay-soft-dev).
 > 
