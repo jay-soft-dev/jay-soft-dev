@@ -16,9 +16,8 @@
 # 💫 MY PORTFOLIO
 
 👋 Hi, I'm **Jay Pawar**  
-🎓 **BCA (Science) Student | Tech Enthusiast**  
 💻 Passionate about **Full Stack Development** & **Software Engineering**  
-🌱 Currently building web apps and honing problem-solving skills with C/C++  
+🌱 Currently building practical web applications and honing problem-solving skills with C/C++  
 
 ---
 
@@ -35,22 +34,22 @@
 🚀 **Featured Projects:**
 
 - 📌 **[Mould PM Plan — ToolSync PM](https://spinks-softech-pm-plan-handel.web.app)**
-  * **Description:** Preventive Maintenance planning and tracking web app for 70+ injection moulding tools with `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
+  * **Description:** A web application built for industrial Preventive Maintenance planning and tracking across 70+ injection moulding tools, featuring `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
   * **Tech Stack:** `HTML` `Tailwind CSS` `JavaScript` `ExcelJS` `Tesseract.js`
   * 🌐 **Live Demo:** [Live App](https://spinks-softech-pm-plan-handel.web.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
 
 - 📌 **[ATS-Friendly Resume Editor](https://resume-editor-weld-three.vercel.app/)**
-  * **Description:** A clean web-based resume editor built for structured formatting and ATS-friendly resume creation.
+  * **Description:** A clean, structured resume builder and editor designed for ATS readability and quick resume customization.
   * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
   * 🌐 **Live Demo:** [Live App](https://resume-editor-weld-three.vercel.app/) | 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/resume-editor-)
 
 - 📌 **[Personal Portfolio Website](https://portfolio-website-eta-seven-24.vercel.app)**
-  * **Description:** Personal developer portfolio showcasing software projects, technical skills, and web deployments.
+  * **Description:** Personal developer portfolio showcasing projects, skills, and live web deployments.
   * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
   * 🌐 **Live Demo:** [Live App](https://portfolio-website-eta-seven-24.vercel.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
 
 - 📌 **[News Editorial & Punya Nagari CMS](https://news-editorial-content-management-s.vercel.app/index.html)**
-  * **Description:** Editorial content management interface and newsroom layout platform with workflow state and print-fit planning.
+  * **Description:** Editorial content management dashboard and newsroom layout platform with workflow states and print-fit planning.
   * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
   * 🌐 **Live Demo:** [Editorial CMS](https://news-editorial-content-management-s.vercel.app/index.html) | [Punya Nagari](https://punya-nagari-news-pepar-website.vercel.app/)
 
@@ -112,8 +111,6 @@
 
 ---
 
-### 📊 GitHub Stats:
-
 ### 🏆 GitHub Highlights
 
 <p align="left">
@@ -128,11 +125,7 @@
   </a>
 </p>
 
-### 📈 Contribution Activity Graph
-
 ### 📈 Contribution Activity
 
-- **395+ Contributions** across **45+ repositories** with consistent monthly commits & live builds.
-- View full live contribution graph & activity on **[GitHub Profile](https://github.com/jay-soft-dev)**.
-> Note: If the activity graph image is temporarily slow to load from the external host, view full live commits & contributions directly on [GitHub Profile](https://github.com/jay-soft-dev).
-> 
+- **395+ Contributions** across **45+ repositories** with consistent monthly commits and live deployments.
+- Explore full commit history and live contribution calendar on **[GitHub Profile](https://github.com/jay-soft-dev)**.
