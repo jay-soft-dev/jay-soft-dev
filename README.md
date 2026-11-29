@@ -127,11 +127,7 @@
 
 ### 📈 Live Contribution Graph
 
-<p align="center">
-  <a href="https://github.com/jay-soft-dev">
-    <img src="https://ghchart.rshah.org/22c55e/jay-soft-dev" alt="jay-soft-dev's Green Contribution Graph" width="100%" />
-  </a>
-</p>
+
 
 <p align="center">
   <a href="https://github.com/jay-soft-dev">
