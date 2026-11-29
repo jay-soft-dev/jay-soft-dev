@@ -36,7 +36,7 @@
 - 📌 **[Mould PM Plan — ToolSync PM](https://mould-main89.vercel.app/frontpage.html)**
   * **Description:** A web application built for industrial Preventive Maintenance planning and tracking across 70+ injection moulding tools, featuring `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
   * **Tech Stack:** `HTML` `Tailwind CSS` `JavaScript` `ExcelJS` `Tesseract.js`
-  * 🌐 **Live Demo:** [Live App](https://spinks-softech-pm-plan-handel.web.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
+  * 🌐 **Live Demo:** [Live App](https://mould-main89.vercel.app/frontpage.html) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
 
 - 📌 **[ATS-Friendly Resume Editor](https://resume-editor-weld-three.vercel.app/)**
   * **Description:** A clean, structured resume builder and editor designed for ATS readability and quick resume customization.
