@@ -125,7 +125,16 @@
   </a>
 </p>
 
-### 📈 Contribution Activity
+### 📈 Live Contribution Graph
 
-- **395+ Contributions** across **45+ repositories** with consistent monthly commits and live deployments.
-- Explore full commit history and live contribution calendar on **[GitHub Profile](https://github.com/jay-soft-dev)**.
+<p align="center">
+  <a href="https://github.com/jay-soft-dev">
+    <img src="https://ghchart.rshah.org/7dd3fc/jay-soft-dev" alt="jay-soft-dev's Live GitHub Contribution Graph" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jay-soft-dev">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=jay-soft-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
+</p>
