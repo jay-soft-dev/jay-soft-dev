@@ -34,39 +34,39 @@
 🚀 **Featured Projects:**
 
 - 📌 **[Mould PM Plan — ToolSync PM](https://mould-main89.vercel.app/frontpage.html)**
-  * **Description:** A web application built for industrial Preventive Maintenance planning and tracking across 70+ injection moulding tools, featuring `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
-  * **Tech Stack:** `HTML` `Tailwind CSS` `JavaScript` `ExcelJS` `Tesseract.js`
-  * 🌐 **Live Demo:** [Live App](https://mould-main89.vercel.app/frontpage.html) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
+  - **Description:** A web application built for industrial Preventive Maintenance planning and tracking across 70+ injection moulding tools, featuring `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
+  - **Tech Stack:** `HTML` `Tailwind CSS` `JavaScript` `ExcelJS` `Tesseract.js`
+  - 🌐 **Live Demo:** [Live App](https://mould-main89.vercel.app/frontpage.html) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
 
 - 📌 **[ATS-Friendly Resume Editor](https://resume-editor-weld-three.vercel.app/)**
-  * **Description:** A clean, structured resume builder and editor designed for ATS readability and quick resume customization.
-  * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
-  * 🌐 **Live Demo:** [Live App](https://resume-editor-weld-three.vercel.app/) | 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/resume-editor-)
+  - **Description:** A clean, structured resume builder and editor designed for ATS readability and quick resume customization.
+  - **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
+  - 🌐 **Live Demo:** [Live App](https://resume-editor-weld-three.vercel.app/) | 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/resume-editor-)
 
 - 📌 **[Personal Portfolio Website](https://portfolio-website-eta-seven-24.vercel.app)**
-  * **Description:** Personal developer portfolio showcasing projects, skills, and live web deployments.
-  * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
-  * 🌐 **Live Demo:** [Live App](https://portfolio-website-eta-seven-24.vercel.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
+  - **Description:** Personal developer portfolio showcasing projects, skills, and live web deployments.
+  - **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
+  - 🌐 **Live Demo:** [Live App](https://portfolio-website-eta-seven-24.vercel.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
 
 - 📌 **[News Editorial & Punya Nagari CMS](https://news-editorial-content-management-s.vercel.app/index.html)**
-  * **Description:** Editorial content management dashboard and newsroom layout platform with workflow states and print-fit planning.
-  * **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
-  * 🌐 **Live Demo:** [Editorial CMS](https://news-editorial-content-management-s.vercel.app/index.html) | [Punya Nagari](https://punya-nagari-news-pepar-website.vercel.app/)
+  - **Description:** Editorial content management dashboard and newsroom layout platform with workflow states and print-fit planning.
+  - **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
+  - 🌐 **Live Demo:** [Editorial CMS](https://news-editorial-content-management-s.vercel.app/index.html) | [Punya Nagari](https://punya-nagari-news-pepar-website.vercel.app/)
 
 - 📌 **[Student Notes Save Web](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)**
-  * **Description:** A web application designed for students to organize, store, and manage study notes efficiently.
-  * **Tech Stack:** `HTML` `CSS` `JavaScript`
-  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)
+  - **Description:** A web application designed for students to organize, store, and manage study notes efficiently.
+  - **Tech Stack:** `HTML` `CSS` `JavaScript`
+  - 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)
 
 - 📌 **[Smart Challan Engine](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)**
-  * **Description:** An automated system built to streamline and process digital challan management and tracking logic.
-  * **Tech Stack:** `Software Logic` `Full Stack / Web`
-  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)
+  - **Description:** An automated system built to streamline and process digital challan management and tracking logic.
+  - **Tech Stack:** `Software Logic` `Full Stack / Web`
+  - 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)
 
 - 📌 **[ATM System Application](https://github.com/jay-soft-dev/ATM)**
-  * **Description:** A core logic implementation simulating standard Automated Teller Machine operations such as deposits, withdrawals, and balance inquiries.
-  * **Tech Stack:** `C` `C++`
-  * 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/ATM)
+  - **Description:** A core logic implementation simulating standard Automated Teller Machine operations such as deposits, withdrawals, and balance inquiries.
+  - **Tech Stack:** `C` `C++`
+  - 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/ATM)
 
 ---
 
@@ -126,6 +126,12 @@
 </p>
 
 ### 📈 Live Contribution Graph
+
+<p align="center">
+  <a href="https://github.com/jay-soft-dev">
+    <img src="https://ghchart.rshah.org/22c55e/jay-soft-dev" alt="jay-soft-dev's Live Green Contribution Graph" width="100%" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/jay-soft-dev">
