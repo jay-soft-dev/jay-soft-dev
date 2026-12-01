@@ -31,42 +31,75 @@
 
 ---
 
-🚀 **Featured Projects:**
+### 🚀 Live Projects
 
-- 📌 **[Mould PM Plan — ToolSync PM](https://mould-main89.vercel.app/frontpage.html)**
-  - **Description:** A web application built for industrial Preventive Maintenance planning and tracking across 70+ injection moulding tools, featuring `[P]`, `[A]`, and `[PIC]` sub-grids, bulk text & OCR schedule import, JSON backup/restore, and Excel export with embedded photos.
-  - **Tech Stack:** `HTML` `Tailwind CSS` `JavaScript` `ExcelJS` `Tesseract.js`
-  - 🌐 **Live Demo:** [Live App](https://mould-main89.vercel.app/frontpage.html) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛠️ Mould PM Plan — ToolSync PM</h4>
+      <p>Industrial Preventive Maintenance planning and tracking app across 70+ injection moulding tools with <code>[P]</code>, <code>[A]</code>, and <code>[PIC]</code> sub-grids, bulk text &amp; OCR schedule import, JSON backup/restore, and Excel export with embedded photos.</p>
+      <p><strong>Tech:</strong> <code>HTML</code> <code>Tailwind CSS</code> <code>JavaScript</code> <code>ExcelJS</code> <code>Tesseract.js</code></p>
+      <p>
+        <a href="https://mould-main89.vercel.app/frontpage.html"><img src="https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📄 ATS-Friendly Resume Editor</h4>
+      <p>A clean, structured web-based resume builder and editor designed for ATS readability, clean typography, and instant resume customization.</p>
+      <p><strong>Tech:</strong> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Vercel</code></p>
+      <p>
+        <a href="https://resume-editor-weld-three.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/jay-soft-dev/resume-editor-"><img src="https://img.shields.io/badge/GitHub_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Code" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Personal Portfolio Website</h4>
+      <p>Personal developer portfolio showcasing software engineering projects, technical skills, certifications, and live web deployments.</p>
+      <p><strong>Tech:</strong> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Vercel</code></p>
+      <p>
+        <a href="https://portfolio-website-eta-seven-24.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📰 News Editorial &amp; Punya Nagari CMS</h4>
+      <p>Editorial content management dashboard and newsroom layout platform with workflow states, story organization, and print-fit planning.</p>
+      <p><strong>Tech:</strong> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Vercel</code></p>
+      <p>
+        <a href="https://news-editorial-content-management-s.vercel.app/index.html"><img src="https://img.shields.io/badge/Editorial_CMS-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Editorial CMS" /></a>
+        <a href="https://punya-nagari-news-pepar-website.vercel.app/"><img src="https://img.shields.io/badge/Newsroom_Live-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Newsroom Live" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- 📌 **[ATS-Friendly Resume Editor](https://resume-editor-weld-three.vercel.app/)**
-  - **Description:** A clean, structured resume builder and editor designed for ATS readability and quick resume customization.
-  - **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
-  - 🌐 **Live Demo:** [Live App](https://resume-editor-weld-three.vercel.app/) | 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/resume-editor-)
+### 📦 Core Logic & Systems Repositories
 
-- 📌 **[Personal Portfolio Website](https://portfolio-website-eta-seven-24.vercel.app)**
-  - **Description:** Personal developer portfolio showcasing projects, skills, and live web deployments.
-  - **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
-  - 🌐 **Live Demo:** [Live App](https://portfolio-website-eta-seven-24.vercel.app) | 🔗 **GitHub:** [jay-soft-dev](https://github.com/jay-soft-dev)
-
-- 📌 **[News Editorial & Punya Nagari CMS](https://news-editorial-content-management-s.vercel.app/index.html)**
-  - **Description:** Editorial content management dashboard and newsroom layout platform with workflow states and print-fit planning.
-  - **Tech Stack:** `HTML` `CSS` `JavaScript` `Vercel`
-  - 🌐 **Live Demo:** [Editorial CMS](https://news-editorial-content-management-s.vercel.app/index.html) | [Punya Nagari](https://punya-nagari-news-pepar-website.vercel.app/)
-
-- 📌 **[Student Notes Save Web](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)**
-  - **Description:** A web application designed for students to organize, store, and manage study notes efficiently.
-  - **Tech Stack:** `HTML` `CSS` `JavaScript`
-  - 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-)
-
-- 📌 **[Smart Challan Engine](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)**
-  - **Description:** An automated system built to streamline and process digital challan management and tracking logic.
-  - **Tech Stack:** `Software Logic` `Full Stack / Web`
-  - 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-)
-
-- 📌 **[ATM System Application](https://github.com/jay-soft-dev/ATM)**
-  - **Description:** A core logic implementation simulating standard Automated Teller Machine operations such as deposits, withdrawals, and balance inquiries.
-  - **Tech Stack:** `C` `C++`
-  - 🔗 **Repository:** [GitHub Code](https://github.com/jay-soft-dev/ATM)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>📚 Student Notes Save Web</h4>
+      <p>Web utility designed for students to organize, store, and manage study notes efficiently.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <a href="https://github.com/jay-soft-dev/STUDENT-NOTES-SAVE-WEB-"><img src="https://img.shields.io/badge/GitHub_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Code" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🚦 Smart Challan Engine</h4>
+      <p>Automated system built to streamline and process digital challan management and tracking logic.</p>
+      <p><code>Software Logic</code> <code>Web</code></p>
+      <a href="https://github.com/jay-soft-dev/SMART-CHALLAN-ENGINE-"><img src="https://img.shields.io/badge/GitHub_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Code" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏧 ATM System Application</h4>
+      <p>Core logic implementation simulating standard ATM operations like deposits, withdrawals, and balance checks.</p>
+      <p><code>C</code> <code>C++</code></p>
+      <a href="https://github.com/jay-soft-dev/ATM"><img src="https://img.shields.io/badge/GitHub_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Code" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -99,15 +132,52 @@
 
 ---
 
-### 📜 Certifications:
+### 📜 Certifications
 
-- ☁️ **AWS Academy Graduate – Cloud Foundations** (20 Hours) | [Verify Badge](https://www.credly.com/go/4hpiCFuu)
-- 🤖 **AWS Academy Graduate – Generative AI Foundations** (12 Hours) | [Verify Badge](https://www.credly.com/badges/ea24ae41-c66f-4397-b088-dcf92f20c378)
-- 🎓 **Certificate in Basics of AI** – *Amity University Online*
-- 📊 **Certificate in Advanced Excel** – *Amity University Online*
-- 💼 **Certificate in Strategic Human Resource Management** – *Amity University Online*
-- 🎯 **Certificate in Leadership and Motivation in Organization** – *Amity University Online*
-- ⚡ **Modules Completed:** *Programming in C*, *Computer Fundamentals*, *Introduction to Computers* (Amity University)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>☁️ AWS Academy Graduate – Cloud Foundations</h4>
+      <p><strong>Issuer:</strong> Amazon Web Services (20 Hours)</p>
+      <a href="https://www.credly.com/go/4hpiCFuu"><img src="https://img.shields.io/badge/Verify_Badge-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="Verify Badge" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 AWS Academy Graduate – Generative AI Foundations</h4>
+      <p><strong>Issuer:</strong> Amazon Web Services (12 Hours)</p>
+      <a href="https://www.credly.com/badges/ea24ae41-c66f-4397-b088-dcf92f20c378"><img src="https://img.shields.io/badge/Verify_Badge-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="Verify Badge" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 AWS Academy Graduate – Machine Learning Foundations</h4>
+      <p><strong>Issuer:</strong> Amazon Web Services (Credly Digital Badge)</p>
+      <code>Machine Learning</code> <code>AWS Academy</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎓 Certificate in Basics of AI</h4>
+      <p><strong>Issuer:</strong> Amity University Online</p>
+      <code>Artificial Intelligence</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 Certificate in Advanced Excel</h4>
+      <p><strong>Issuer:</strong> Amity University Online</p>
+      <code>Data Analysis</code> <code>Spreadsheets</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💼 Strategic HRM &amp; Organizational Leadership</h4>
+      <p><strong>Issuer:</strong> Amity University Online (2 Certificates)</p>
+      <code>Management</code> <code>Leadership</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>⚡ Academic Coursework Modules — Amity University</h4>
+      <p>Completed modules in <strong>Programming in C</strong>, <strong>Computer Fundamentals</strong>, and <strong>Introduction to Computers</strong>.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
