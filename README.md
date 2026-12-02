@@ -151,7 +151,7 @@
     <td width="50%" valign="top">
       <h4>🧠 AWS Academy Graduate – Machine Learning Foundations</h4>
       <p><strong>Issuer:</strong> Amazon Web Services (Credly Digital Badge)</p>
-      <code>Machine Learning</code> <code>AWS Academy</code>
+      <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
     </td>
     <td width="50%" valign="top">
       <h4>🎓 Certificate in Basics of AI</h4>
