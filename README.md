@@ -158,36 +158,36 @@
     <td width="50%" valign="top">
       <h4>☁️ AWS Academy Graduate – Cloud Foundations</h4>
       <p><strong>Issuer:</strong> Amazon Web Services (20 Hours)</p>
-      <a href="https://www.credly.com/go/4hpiCFuu"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
+      <code>Cloud Computing</code> <code>AWS Academy</code>
     </td>
     <td width="50%" valign="top">
       <h4>🤖 AWS Academy Graduate – Generative AI Foundations</h4>
       <p><strong>Issuer:</strong> Amazon Web Services (12 Hours)</p>
-      <a href="https://www.credly.com/badges/ea24ae41-c66f-4397-b088-dcf92f20c378"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
+      <code>Generative AI</code> <code>AWS Academy</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🧠 AWS Academy Graduate – Machine Learning Foundations</h4>
       <p><strong>Issuer:</strong> Amazon Web Services (Credly Badge)</p>
-      <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
+      <code>Machine Learning</code> <code>AWS Academy</code>
     </td>
     <td width="50%" valign="top">
       <h4>🎓 Certificate in Basics of AI</h4>
       <p><strong>Issuer:</strong> Amity University Online</p>
-      <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
+      <code>Artificial Intelligence</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>📊 Certificate in Advanced Excel</h4>
       <p><strong>Issuer:</strong> Amity University Online</p>
-      <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
+      <code>Data Analysis</code> <code>Spreadsheets</code>
     </td>
     <td width="50%" valign="top">
       <h4>💼 Strategic HRM &amp; Organizational Leadership</h4>
       <p><strong>Issuer:</strong> Amity University Online (2 Certificates)</p>
-      <a href="https://github.com/jay-soft-dev"><img src="https://img.shields.io/badge/View_Certificate-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white" alt="View Certificate" /></a>
+      <code>Management</code> <code>Leadership</code>
     </td>
   </tr>
   <tr>
